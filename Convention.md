@@ -4,7 +4,12 @@
 - 상수 → SNAKE_CASE
 - 클래스명, 컴포넌트명 → PascalCase
 
-## 🌸 Merge & Branch
+## 📢 Branch
+- github 전략
+- 브랜치명 feature/*
+- vercel ci 통과, approved 이후 rebase merge 및 삭제
+
+## 🌸 Merge
 - 최소 1명의 approve 통과
 - husky 및 build ci 통과
 - squash merge
