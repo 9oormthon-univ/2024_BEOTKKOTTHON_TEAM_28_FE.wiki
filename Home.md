@@ -3,6 +3,8 @@
 > 기획자와 디자이너, 개발자의 성장 척도를 기록하여, 
 개인의 성장 척도와 팀의 성장을 도와주는 프로덕트입니다!
 
+🔗 [더 알아보기](https://startupvally-goormthon.oopy.io/)
+
 ![image](https://github.com/goormthon-Univ/2024_BEOTKKOTTHON_TEAM_28_FE/assets/75254185/a0e4e972-261b-4125-809a-7a7aceec2a9b)
 ![image](https://github.com/goormthon-Univ/2024_BEOTKKOTTHON_TEAM_28_FE/assets/75254185/09db1ad2-e0c9-46b6-b563-52d3429bafe6)
 ## 핵심기능 (Must Have)
