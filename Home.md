@@ -33,3 +33,15 @@
 ## Communication
 ![image](https://github.com/goormthon-Univ/2024_BEOTKKOTTHON_TEAM_28_FE/assets/75254185/f6b89980-46c4-48b4-a80a-88a5baab067a)
 ![image](https://github.com/goormthon-Univ/2024_BEOTKKOTTHON_TEAM_28_FE/assets/75254185/d1add7a3-b07d-4be6-8929-5a1405225888)
+
+## Team Member
+|역할|이름|
+|:--:|:--:|
+|PM|김영원|
+|Designer|안재윤|
+|Back-End|[임정우](https://github.com/dlawjddn)|
+|Back-End|[최정흠](https://github.com/JeongHeumChoi)|
+|Front-End|[정아현](https://github.com/a-honey)|
+|Front-End|[박소현](https://github.com/Sohyunnnn)|
+
+🌸 9oormthonUNIV 2기 Team 28 스타트업 밸리
